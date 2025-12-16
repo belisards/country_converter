@@ -1,0 +1,301 @@
+fcode,factiva_name,country_name,ISO2,ISO3,match_type,parent_fcode
+AARCT,Antarctica,Antarctica,AQ,ATA,exact,
+ADRVL,Andorra la Vella,Andorra,AD,AND,partial,ANDO
+AFGH,Afghanistan,Afghanistan,AF,AFG,exact,
+AFRICAZ,Africa,Central African Republic,CF,CAF,partial,ROOT
+ALAND,Åland,Åland Islands,AX,ALA,partial,FIN
+ALB,Albania,Albania,AL,ALB,exact,
+ALG,Algeria,Algeria,DZ,DZA,exact,
+ALXDR,Alexandria (Egypt),Egypt,EG,EGY,partial,EGYPT
+AMSAM,American Samoa,American Samoa,AS,ASM,exact,
+ANDO,Andorra,Andorra,AD,AND,exact,
+ANGOL,Angola,Angola,AO,AGO,exact,
+ANGUIL,Anguilla,Anguilla,AI,AIA,exact,
+ANTA,Antigua and Barbuda,Antigua and Barbuda,AG,ATG,exact,
+ARCT,Arctic,Antarctica,AQ,ATA,partial,ROOT
+ARG,Argentina,Argentina,AR,ARG,exact,
+ARMEN,Armenia,Armenia,AM,ARM,exact,
+ARUBA,Aruba,Aruba,AW,ABW,exact,
+AUSCAP,Australian Capital Territory,Australia,AU,AUS,partial,AUSTR
+AUSNZ,Australia/Oceania,Australia,AU,AUS,partial,APACZ
+AUST,Austria,Austria,AT,AUT,exact,
+AUSTR,Australia,Australia,AU,AUS,exact,
+AZERB,Azerbaijan,Azerbaijan,AZ,AZE,exact,
+BAH,Bahamas,Bahamas,BS,BHS,exact,
+BAHRN,Bahrain,Bahrain,BH,BHR,exact,
+BANDH,Bangladesh,Bangladesh,BD,BGD,exact,
+BARB,Barbados,Barbados,BB,BRB,exact,
+BELG,Belgium,Belgium,BE,BEL,exact,
+BELZ,Belize,Belize,BZ,BLZ,exact,
+BENIN,Benin,Benin,BJ,BEN,exact,
+BENINC,Benin City (Discontinued from 14th March 2017),Benin,BJ,BEN,partial,NIGEA
+BERM,Bermuda,Bermuda,BM,BMU,exact,
+BHUTAN,Bhutan,Bhutan,BT,BTN,exact,
+BIOT,British Indian Ocean Territory,British Indian Ocean Territory,IO,IOT,exact,
+BISSAU,Bissau,Guinea-Bissau,GW,GNB,partial,GUBI
+BOL,Bolivia,Bolivia,BO,BOL,exact,
+BOTS,Botswana,Botswana,BW,BWA,exact,
+BOUV,Bouvet Island,Bouvet Island,BV,BVT,exact,
+BRAZ,Brazil,Brazil,BR,BRA,exact,
+BRUNEI,Brunei,Brunei Darussalam,BN,BRN,partial,SEASIAZ
+BSHZG,Bosnia and Herzegovina,Bosnia and Herzegovina,BA,BIH,exact,
+BUL,Bulgaria,Bulgaria,BG,BGR,exact,
+BURMA,Myanmar,Myanmar,MM,MMR,exact,
+BURUN,Burundi,Burundi,BI,BDI,exact,
+BVI,British Virgin Islands,British Virgin Islands,VG,VGB,exact,
+BYELRS,Belarus,Belarus,BY,BLR,exact,
+CAFR,Central African Republic,Central African Republic,CF,CAF,exact,
+CAMER,Cameroon,Cameroon,CM,CMR,exact,
+CANA,Canada,Canada,CA,CAN,exact,
+CAYI,Cayman Islands,Cayman Islands,KY,CYM,exact,
+CDIS,Central District (Israel),Israel,IL,ISR,partial,ISRAEL
+CEAFRZ,Central Africa,Central African Republic,CF,CAF,partial,AFRICAZ
+CFIN,Central Finland,Finland,FI,FIN,partial,FIN
+CHAD,Chad,Chad,TD,TCD,exact,
+CHIL,Chile,Chile,CL,CHL,exact,
+CHINA,China,China,CN,CHN,exact,
+CHINAZ,Greater China,China,CN,CHN,partial,EASIAZ
+CHNISL,Channel Islands,Channel Islands,,CHI,exact,
+CHR,Christmas Island,Christmas Island,CX,CXR,exact,
+COCOS,Cocos (Keeling) Islands,Cocos (Keeling) Islands,CC,CCK,exact,
+COL,Colombia,Colombia,CO,COL,exact,
+COMOR,Comoros,Comoros,KM,COM,exact,
+CONGO,Congo Republic,Congo Republic,CG,COG,exact,
+COOKIS,Cook Islands,Cook Islands,CK,COK,exact,
+COSR,Costa Rica,Costa Rica,CR,CRI,exact,
+CRDEN,Capital Region (Denmark),Denmark,DK,DNK,partial,DEN
+CRTIA,Croatia,Croatia,HR,HRV,exact,
+CUBA,Cuba,Cuba,CU,CUB,exact,
+CYPR,Cyprus,Cyprus,CY,CYP,exact,
+CZREP,Czech Republic,Czechia,CZ,CZE,exact,
+DEN,Denmark,Denmark,DK,DNK,exact,
+DJCITY,Djibouti City,Djibouti,DJ,DJI,partial,TAI
+DOMA,Dominica,Dominica,DM,DMA,exact,
+DOMR,Dominican Republic,Dominican Republic,DO,DOM,exact,
+ECU,Ecuador,Ecuador,EC,ECU,exact,
+EGYPT,Egypt,Egypt,EG,EGY,exact,
+ELSAL,El Salvador,El Salvador,SV,SLV,exact,
+EQGNA,Equatorial Guinea,Equatorial Guinea,GQ,GNQ,exact,
+ERTRA,Eritrea,Eritrea,ER,ERI,exact,
+ESTNIA,Estonia,Estonia,EE,EST,exact,
+ETHPA,Ethiopia,Ethiopia,ET,ETH,exact,
+FAEROE,Faroe Islands,Faroe Islands,FO,FRO,exact,
+FALK,Falkland Islands,Falkland Islands,FK,FLK,exact,
+FDBRA,Federal District (Brazil),Brazil,BR,BRA,partial,BRAZ
+FESMIC,Micronesia,"Micronesia, Fed. Sts.",FM,FSM,partial,DVPCOZ
+FGNA,French Guiana,French Guiana,GF,GUF,exact,
+FIJI,Fiji,Fiji,FJ,FJI,exact,
+FIN,Finland,Finland,FI,FIN,exact,
+FPOLY,French Polynesia,French Polynesia,PF,PYF,exact,
+FRA,France,France,FR,FRA,exact,
+GABON,Gabon,Gabon,GA,GAB,exact,
+GAMB,Gambia,Gambia,GM,GMB,exact,
+GFR,Germany,Germany,DE,DEU,exact,
+GHANA,Ghana,Ghana,GH,GHA,exact,
+GIB,Gibraltar,Gibraltar,GI,GIB,exact,
+GREECE,Greece,Greece,^GR$|^EL$,GRC,exact,
+GREENL,Greenland,Greenland,GL,GRL,exact,
+GREN,Grenada,Grenada,GD,GRD,exact,
+GRGIA,Georgia,Georgia,GE,GEO,exact,
+GUAD,Guadeloupe,Guadeloupe,GP,GLP,exact,
+GUAM,Guam,Guam,GU,GUM,exact,
+GUAT,Guatemala,Guatemala,GT,GTM,exact,
+GUBI,Guinea-Bissau,Guinea-Bissau,GW,GNB,exact,
+GUERN,Guernsey,Guernsey,GG,GGY,exact,
+GUREP,Guinea,Guinea,GN,GIN,exact,
+GUTMC,Guatemala City,Guatemala,GT,GTM,partial,GUAT
+GUY,Guyana,Guyana,GY,GUY,exact,
+HAIT,Haiti,Haiti,HT,HTI,exact,
+HEARD,Heard and McDonald Islands,Heard and McDonald Islands,HM,HMD,exact,
+HKONG,Hong Kong,Hong Kong,HK,HKG,exact,
+HON,Honduras,Honduras,HN,HND,exact,
+HUNG,Hungary,Hungary,HU,HUN,exact,
+HYDERA,Hyderabad (India),India,IN,IND,partial,TELAN
+ICEL,Iceland,Iceland,IS,ISL,exact,
+ILEFRA,Ile-de-France,France,FR,FRA,partial,FRA
+INDIA,India,India,IN,IND,exact,
+INDNAP,Indianapolis,India,IN,IND,partial,USIN
+INDOCHZ,Indo-China,China,CN,CHN,partial,SEASIAZ
+INDON,Indonesia,Indonesia,ID,IDN,exact,
+INDSUBZ,Indian Subcontinent,India,IN,IND,partial,SASIAZ
+INNMON,Inner Mongolia,Mongolia,MN,MNG,partial,CHINA
+IRAN,Iran,Iran,IR,IRN,exact,
+IRAQ,Iraq,Iraq,IQ,IRQ,exact,
+IRE,Ireland,Ireland,IE,IRL,exact,
+ISLEOM,Isle of Man,Isle of Man,IM,IMN,exact,
+ISRAEL,Israel,Israel,IL,ISR,exact,
+ITALY,Italy,Italy,IT,ITA,exact,
+JAMA,Jamaica,Jamaica,JM,JAM,exact,
+JAP,Japan,Japan,JP,JPN,exact,
+JERSEY,Jersey,Jersey,JE,JEY,exact,
+JORDAN,Jordan,Jordan,JO,JOR,exact,
+KAMPA,Cambodia,Cambodia,KH,KHM,exact,
+KAZK,Kazakhstan,Kazakhstan,KZ,KAZ,exact,
+KENYA,Kenya,Kenya,KE,KEN,exact,
+KIRB,Kiribati,Kiribati,KI,KIR,exact,
+KIRGH,Kyrgyzstan,Kyrgyzstan,KG,KGZ,exact,
+KOCHI,Kochi (Japan) (Discontinued from 15th November 2016),Japan,JP,JPN,partial,JAP
+KOCHII,Kochi (India) (Discontinued from 16th January 2018),India,IN,IND,partial,KERALA
+KOSOVO,Kosovo,Kosovo,XK,XKX,exact,
+KUCTY,Kuwait City,Kuwait,KW,KWT,partial,KUWAIT
+KUWAIT,Kuwait,Kuwait,KW,KWT,exact,
+LAOS,Laos,Laos,LA,LAO,exact,
+LATV,Latvia,Latvia,LV,LVA,exact,
+LAUST,Lower Austria,Austria,AT,AUT,partial,AUST
+LEBAN,Lebanon,Lebanon,LB,LBN,exact,
+LESOT,Lesotho,Lesotho,LS,LSO,exact,
+LIBER,Liberia,Liberia,LR,LBR,exact,
+LIBYA,Libya,Libya,LY,LBY,exact,
+LIECHT,Liechtenstein,Liechtenstein,LI,LIE,exact,
+LITH,Lithuania,Lithuania,LT,LTU,exact,
+LUX,Luxembourg,Luxembourg,LU,LUX,exact,
+LUXCI,Luxembourg City,Luxembourg,LU,LUX,partial,LUX
+MACAO,Macau,Macau,MO,MAC,exact,
+MAH,Marshall Islands,Marshall Islands,MH,MHL,exact,
+MALAG,Madagascar,Madagascar,MG,MDG,exact,
+MALAW,Malawi,Malawi,MW,MWI,exact,
+MALAY,Malaysia,Malaysia,MY,MYS,exact,
+MALDR,Maldives,Maldives,MV,MDV,exact,
+MALI,Mali,Mali,ML,MLI,exact,
+MALTA,Malta,Malta,MT,MLT,exact,
+MARQ,Martinique,Martinique,MQ,MTQ,exact,
+MAURTN,Mauritania,Mauritania,MR,MRT,exact,
+MAURTS,Mauritius,Mauritius,MU,MUS,exact,
+MAYO,Mayo,Mayotte,YT,MYT,partial,IRE
+MAYOT,Mayotte,Mayotte,YT,MYT,exact,
+MCDNIA,North Macedonia,North Macedonia,MK,MKD,exact,
+MEX,Mexico,Mexico,MX,MEX,exact,
+MNTNG,Montenegro,Montenegro,ME,MNE,exact,
+MOLDV,Moldova,Moldova,MD,MDA,exact,
+MONAC,Monaco,Monaco,MC,MCO,exact,
+MONGLA,Mongolia,Mongolia,MN,MNG,exact,
+MONT,Montserrat,Montserrat,MS,MSR,exact,
+MOROC,Morocco,Morocco,MA,MAR,exact,
+MOZAM,Mozambique,Mozambique,MZ,MOZ,exact,
+MXCITY,Mexico City,Mexico,MX,MEX,partial,MEX
+NAMIB,Namibia,Namibia,NA,NAM,exact,
+NANT,Curaçao,Curaçao,CW,CUW,exact,
+NAURU,Nauru,Nauru,NR,NRU,exact,
+NDIS,Northern District (Israel),Israel,IL,ISR,partial,ISRAEL
+NEPAL,Nepal,Nepal,NP,NPL,exact,
+NETH,Netherlands,Netherlands,NL,NLD,exact,
+NEWCAL,New Caledonia,New Caledonia,NC,NCL,exact,
+NICG,Nicaragua,Nicaragua,NI,NIC,exact,
+NIGEA,Nigeria,Nigeria,NG,NGA,exact,
+NIGER,Niger,Niger,NE,NER,exact,
+NIREL,Northern Ireland,Ireland,IE,IRL,partial,UK
+NIUE,Niue,Niue,NU,NIU,exact,
+NKOREA,North Korea,North Korea,KP,PRK,exact,
+NOMARI,Northern Mariana Islands,Northern Mariana Islands,MP,MNP,exact,
+NORDPA,Hauts-de-France,France,FR,FRA,partial,FRA
+NORF,Norfolk,Norfolk Island,NF,NFK,partial,ELAND
+NORFIS,Norfolk Island,Norfolk Island,NF,NFK,exact,
+NORW,Norway,Norway,NO,NOR,exact,
+NTHRG,Northeastern Region (Iceland),Iceland,IS,ISL,partial,ICEL
+NZ,New Zealand,New Zealand,NZ,NZL,exact,
+OMAN,Oman,Oman,OM,OMN,exact,
+PAKIS,Pakistan,Pakistan,PK,PAK,exact,
+PALAU,Palau,Palau,PW,PLW,exact,
+PALEST,Palestine,Palestine,PS,PSE,exact,
+PANA,Panama,Panama,PA,PAN,exact,
+PAPNG,Papua New Guinea,Papua New Guinea,PG,PNG,exact,
+PARA,Paraguay,Paraguay,PY,PRY,exact,
+PERU,Peru,Peru,PE,PER,exact,
+PHLNS,Philippines,Philippines,PH,PHL,exact,
+PITCIS,Pitcairn,Pitcairn,PN,PCN,exact,
+PNMCTY,Panama City,Panama,PA,PAN,partial,PANA
+POL,Poland,Poland,PL,POL,exact,
+PORL,Portugal,Portugal,PT,PRT,exact,
+PSPAIN,Port of Spain,Spain,ES,ESP,partial,TRTO
+PST,Sao Tome and Principe,Sao Tome and Principe,ST,STP,exact,
+PURI,Puerto Rico,Puerto Rico,PR,PRI,exact,
+QATAR,Qatar,Qatar,QA,QAT,exact,
+ROM,Romania,Romania,RO,ROU,exact,
+RUSS,Russia,Russia,RU,RUS,exact,
+RWANDA,Rwanda,Rwanda,RW,RWA,exact,
+SAARAB,Saudi Arabia,Saudi Arabia,SA,SAU,exact,
+SAFR,South Africa,South Africa,ZA,ZAF,exact,
+SANTI,Santiago (Chile),Chile,CL,CHL,partial,CHIL
+SAOTO,São Tomé,Sao Tome and Principe,ST,STP,partial,PST
+SAUSTR,South Australia,Australia,AU,AUS,partial,AUSTR
+SDEN,Southern Denmark,Denmark,DK,DNK,partial,DEN
+SDIS,Southern District (Israel),Israel,IL,ISR,partial,ISRAEL
+SENEG,Senegal,Senegal,SN,SEN,exact,
+SEYCH,Seychelles,Seychelles,SC,SYC,exact,
+SGSSI,South Georgia and South Sandwich Islands,Georgia,GE,GEO,partial,SAMZ
+SILEN,Sierra Leone,Sierra Leone,SL,SLE,exact,
+SINGP,Singapore,Singapore,SG,SGP,exact,
+SKIT,St. Kitts and Nevis,St. Kitts and Nevis,KN,KNA,exact,
+SKOREA,South Korea,South Korea,KR,KOR,exact,
+SLUC,Saint Lucia,St. Lucia,LC,LCA,exact,
+SLVAK,Slovakia,Slovakia,SK,SVK,exact,
+SLVNIA,Slovenia,Slovenia,SI,SVN,exact,
+SMARNO,San Marino,San Marino,SM,SMR,exact,
+SOGNFJ,Sogn og Fjordane,Jordan,JO,JOR,partial,NORW
+SOLIL,Solomon Islands,Solomon Islands,SB,SLB,exact,
+SOMAI,Somaliland,Mali,ML,MLI,partial,SOMAL
+SOMAL,Somalia,Somalia,SO,SOM,exact,
+SOUSUD,South Sudan,South Sudan,SS,SSD,exact,
+SPAIN,Spain,Spain,ES,ESP,exact,
+SPENI,Southern Peninsula (Iceland),Iceland,IS,ISL,partial,ICEL
+SPSAH,Western Sahara,Western Sahara,EH,ESH,exact,
+SRILAN,Sri Lanka,Sri Lanka,LK,LKA,exact,
+STHEL,St. Helena,St. Helena,SH,SHN,exact,
+STPM,St. Pierre and Miquelon,St. Pierre and Miquelon,PM,SPM,exact,
+SUDAN,Sudan,Sudan,SD,SDN,exact,
+SURM,Suriname,Suriname,SR,SUR,exact,
+SVALB,Svalbard and Jan Mayen Islands,Svalbard and Jan Mayen Islands,SJ,SJM,exact,
+SVIN,St. Vincent and the Grenadines,St. Vincent and the Grenadines,VC,VCT,exact,
+SWAZD,Eswatini,Eswatini,SZ,SWZ,exact,
+SWED,Sweden,Sweden,SE,SWE,exact,
+SWFIN,Southwest Finland,Finland,FI,FIN,partial,FIN
+SWITZ,Switzerland,Switzerland,CH,CHE,exact,
+SYRIA,Syria,Syria,SY,SYR,exact,
+TADZK,Tajikistan,Tajikistan,TJ,TJK,exact,
+TAI,Djibouti,Djibouti,DJ,DJI,exact,
+TAIWAN,Taiwan,Taiwan,TW,TWN,exact,
+TANZA,Tanzania,Tanzania,TZ,TZA,exact,
+TCAI,Turks and Caicos Islands,Turks and Caicos Islands,TC,TCA,exact,
+THAIL,Thailand,Thailand,TH,THA,exact,
+TIMOR,Timor-Leste,Timor-Leste,TL,TLS,exact,
+TIRAN,Tirana,Iran,IR,IRN,partial,ALB
+TOGO,Togo,Togo,TG,TGO,exact,
+TOKLAU,Tokelau,Tokelau,TK,TKL,exact,
+TONGA,Tonga,Tonga,TO,TON,exact,
+TRTO,Trinidad and Tobago,Trinidad and Tobago,TT,TTO,exact,
+TUNCTY,Tunis,Tunisia,TN,TUN,partial,TUNIS
+TUNIS,Tunisia,Tunisia,TN,TUN,exact,
+TURKM,Turkmenistan,Turkmenistan,TM,TKM,exact,
+TURNC,Turkish Republic of Northern Cyprus,Cyprus,CY,CYP,partial,CYPR
+TVLU,Tuvalu,Tuvalu,TV,TUV,exact,
+UAE,United Arab Emirates,United Arab Emirates,AE,ARE,exact,
+UAUST,Upper Austria,Austria,AT,AUT,partial,AUST
+UGANDA,Uganda,Uganda,UG,UGA,exact,
+UK,United Kingdom,United Kingdom,^GB$|^UK$,GBR,exact,
+UKRN,Ukraine,Ukraine,UA,UKR,exact,
+UPVOLA,Burkina Faso,Burkina Faso,BF,BFA,exact,
+URU,Uruguay,Uruguay,UY,URY,exact,
+USA,United States,United States,US,USA,exact,
+USGA,Georgia (US),Georgia,GE,GEO,partial,USS
+USIN,Indiana,India,IN,IND,partial,USC
+USNJ,New Jersey,Jersey,JE,JEY,partial,USE
+USNM,New Mexico,Mexico,MX,MEX,partial,USW
+UZBK,Uzbekistan,Uzbekistan,UZ,UZB,exact,
+VALENA,Valencia (Venezuela) (Discontinued from 17th November 2015),Venezuela,VE,VEN,partial,VEN
+VALENC,Valencia (Spain),Spain,ES,ESP,partial,SPAIN
+VANU,Vanuatu,Vanuatu,VU,VUT,exact,
+VCAN,Vatican City,Vatican,VA,VAT,partial,WEURZ
+VEN,Venezuela,Venezuela,VE,VEN,exact,
+VICTOR,Victoria (Australia),Australia,AU,AUS,partial,AUSTR
+VICTSY,Victoria (Seychelles),Seychelles,SC,SYC,partial,SEYCH
+VIETN,Vietnam,Vietnam,VN,VNM,exact,
+WALLIS,Wallis and Futuna Islands,Wallis and Futuna Islands,WF,WLF,exact,
+WAUSTR,Western Australia,Australia,AU,AUS,partial,AUSTR
+WSOMOA,Samoa,Samoa,WS,WSM,exact,
+YAMAL,Yamalia (Discontinued from 14th March 2017),Mali,ML,MLI,partial,TYUMEN
+YEMAR,Yemen,Yemen,YE,YEM,exact,
+YUG,Serbia,Serbia,RS,SRB,exact,
+ZAIRE,Democratic Republic of the Congo,DR Congo,CD,COD,exact,
+ZAMBIA,Zambia,Zambia,ZM,ZMB,exact,
+ZEAL,Zealand,New Zealand,NZ,NZL,partial,DEN
+ZIMBAB,Zimbabwe,Zimbabwe,ZW,ZWE,exact,
